@@ -14,7 +14,7 @@ Creating an insurance quote application using Appsody
 
 # Summary
 
-
+In this code pattern, we will show how to create a sample insurance quote application using Appsody.
 
 # Technologies
 
@@ -23,6 +23,18 @@ Creating an insurance quote application using Appsody
 * Spring
 
 # Description
+
+Appsody is an open source project that provides the following tools you can use to build cloud-native applications:
+
+* a command-line interface to develop containerized applications, test them locally, and then build and deploy them to Kubernetes
+
+* a set of pre-configured "stacks" and templates for popular open source runtimes (such as Node.js and Spring Boot) on which to build applications
+
+When you have completed this code pattern, you will understand how to
+
+* create a frontend web application and a backend REST application using the Appsody Node.js Express and Spring Boot stacks
+* test the applications locally in a containerized environment
+* deploy the applications to the IBM Cloud Kubernetes Service
 
 # Flow
 
@@ -43,4 +55,4 @@ Find the detailed steps for this pattern in the readme file. The steps will show
 
 # Components and services
 
-* 
+* IBM Cloud
