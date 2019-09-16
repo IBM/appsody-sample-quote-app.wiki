@@ -18,7 +18,9 @@ Creating an insurance quote application using Appsody
 
 # Technologies
 
-* 
+* Node.js
+* Java
+* Spring
 
 # Description
 
@@ -42,12 +44,3 @@ Find the detailed steps for this pattern in the readme file. The steps will show
 # Components and services
 
 * 
-
-# Runtimes
-
-* Node.js
-* Java
-* Spring
-
-
-
