@@ -1,6 +1,6 @@
 # Short title
 
-Machine learning using synthesized patient health records
+Creating an insurance quote application using Appsody
 
 # Author
 
